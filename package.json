@@ -14,7 +14,8 @@
     "framer-motion": "^11.3.0",
     "lucide-react": "^0.382.0",
     "recharts": "^2.12.0",
-    "react-ace": "^10.2.0",
+    "react-ace": "^10.1.0",
+    "ace-builds": "^1.32.6",
     "@headlessui/react": "^1.7.15",
     "@heroicons/react": "^2.1.3"
   },

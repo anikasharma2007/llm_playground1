@@ -1,5 +1,5 @@
 import React from 'react';
-import { Spinner } from 'lucide-react';
+// import { Spinner } from 'lucide-react';
 
 interface ResponsePanelProps {
   response: string;
@@ -11,7 +11,7 @@ const ResponsePanel: React.FC<ResponsePanelProps> = ({ response, loading }) => {
     <div className="h-full flex flex-col">
       {loading ? (
         <div className="flex-1 flex items-center justify-center text-peach-accent">
-          <Spinner className="animate-spin h-8 w-8" />
+          {/* <Spinner className="animate-spin h-8 w-8" /> */}
         </div>
       ) : (
         <pre className="whitespace-pre-wrap text-sm text-primary-text overflow-y-auto" style={{ maxHeight: '400px' }}>

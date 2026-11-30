@@ -4,8 +4,8 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Playground from './pages/Playground';
 import ModelsPage from './pages/Models';
-import DocsPage from './pages/Docs';
-import AboutPage from './pages/About';
+// import DocsPage from './pages/Docs';
+// import AboutPage from './pages/About';
 import Footer from './components/Footer';
 
 const App: React.FC = () => {
@@ -17,8 +17,8 @@ const App: React.FC = () => {
           <Route path="/" element={<Hero />} />
           <Route path="/playground" element={<Playground />} />
           <Route path="/models" element={<ModelsPage />} />
-          <Route path="/docs" element={<DocsPage />} />
-          <Route path="/about" element={<AboutPage />} />
+          {/* <Route path="/docs" element={<DocsPage />} /> */}
+          {/* <Route path="/about" element={<AboutPage />} /> */}
         </Routes>
       </main>
       <Footer />
